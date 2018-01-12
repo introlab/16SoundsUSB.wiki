@@ -1,1 +1,1 @@
-Provided by [IntRoLab](https://introlab.3it.usherbrooke.ca)
+Provided by [IntRoLab](https://introlab.3it.usherbrooke.ca), Université de Sherbrooke, Québec, Canada.
