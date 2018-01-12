@@ -1,4 +1,4 @@
-Université de Sherbrooke provides 8SoundsUSB development board under the following conditions:
+Université de Sherbrooke provides 16SoundsUSB development board under the following conditions:
 
 * 16SoundsUSB is intended for use for ENGINEERING DEVELOPMENT, DEMONSTRATION, OR EVALUATION PURPOSES ONLY and is not considered by Université de Sherbrooke to be a finished end-product fit for general consumer use.
 * The 16SoundsUSB board generates, uses, and can radiate radio frequency energy and has not been tested for compliance with the limits of computing devices pursuant to part 15 of FCC rules, which are designed to provide reasonable protection against radio frequency interference. Operation of this equipment in other environments may cause interference with radio communications, in which case the user at his own expense will be required to take whatever measures may be required to correct this interference.
