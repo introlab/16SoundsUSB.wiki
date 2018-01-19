@@ -4,7 +4,7 @@ Vincent-Philippe Rhéaume, ing., M.Sc.A.
 
 **Firmware and Project Management**
 
-[Dominic Létourneau](@doumdi), ing., M.Sc.A.
+[Dominic Létourneau](https://github.com/doumdi), ing., M.Sc.A.
 
 **Supervision**
 
