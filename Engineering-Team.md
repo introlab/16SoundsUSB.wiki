@@ -1,6 +1,6 @@
 **PCB**
 
-[Vincent-Philippe Rhéaume](https://github.com/vrheaume), ing., M.Sc.A.
+[Vincent-Philippe Rhéaume](https://github.com/vrheaume), ing. jr., M.Sc.A.
 
 **Firmware and Project Management**
 
