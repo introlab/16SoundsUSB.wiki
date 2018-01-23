@@ -2,12 +2,13 @@
 
 [Vincent-Philippe Rhéaume](https://github.com/vrheaume), ing. jr., M.Sc.A.
 
-**Firmware and Project Management**
+**Firmware **
 
+[Cédric Godin](https://github.com/cedgod)
 [Dominic Létourneau](https://github.com/doumdi), ing., M.Sc.A.
 
-**Supervision**
+**Supervision / Project Management **
 
+[Dominic Létourneau](https://github.com/doumdi), ing., M.Sc.A.
 François Michaud, ing., Ph.D.
-
 
