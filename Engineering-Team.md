@@ -4,7 +4,7 @@
 
 **Firmware **
 
-[Cédric Godin](https://github.com/cedgod)
+[Cédric Godin](https://github.com/GodCed)
 [Dominic Létourneau](https://github.com/doumdi), ing., M.Sc.A.
 
 **Supervision / Project Management **
