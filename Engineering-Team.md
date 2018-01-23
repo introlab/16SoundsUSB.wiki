@@ -11,4 +11,3 @@
 François Michaud, ing., Ph.D.
 
 
-The design is based on the [xCORE-200 Multichannel Audio Platform](https://www.xmos.com/support/boards?product=18334).
