@@ -1,4 +1,5 @@
-Enable capture on all microphones.
+# Enable capture on all microphones.
+
 `
 #!/bin/bash
 
