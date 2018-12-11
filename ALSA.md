@@ -12,3 +12,12 @@ else
 	echo "Please specify card number."
 fi
 ```
+
+
+
+To save ALSA configurations, execute:
+
+`sudo alsactl store 0`
+
+This should save configurations to the ALSA init file which gets loaded every startup.
+
