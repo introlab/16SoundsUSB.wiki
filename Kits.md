@@ -1,1 +1,1 @@
-Coming soon in 2018.
+[Please contact Pr. François Michaud if you are interested in a 16SoundsUSB kit](mailto:francois.michaud@usherbrooke.ca).
